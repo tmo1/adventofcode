@@ -1,7 +1,6 @@
 # https://adventofcode.com/2026/day/2
 
-waypoints = 'roygbv'
-program = 'r' + open(0).readline().strip()
+waypoints, program = 'roygbv', 'r' + open(0).readline().strip()
 steps = {(waypoint, waypoint): 6 for waypoint in waypoints}
 for i, waypoint1 in enumerate(waypoints):
     for j, waypoint2 in enumerate(waypoints[i + 1:], start=i + 1):
